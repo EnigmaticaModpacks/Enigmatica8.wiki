@@ -4,4 +4,3 @@
 - Server
     - [Installing A Server](https://github.com/NillerMedDild/Enigmatica8/wiki/Installing-A-Server)
     - [Automatic Server Updates](https://github.com/NillerMedDild/Enigmatica8/wiki/Automatic-Server-Updates)
-    - [Commands](https://github.com/NillerMedDild/Enigmatica8/wiki/Commands)
