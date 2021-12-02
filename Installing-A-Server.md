@@ -7,7 +7,7 @@
 
 ***
 
-## **NOTE:** Java 17 or above is required for Minecraft 1.18+
+## Java 17 or above is required for Minecraft 1.18+
 You can download it here: https://adoptium.net/
 
 # Installation
