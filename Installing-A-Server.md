@@ -9,6 +9,8 @@
 
 # Installation
 
+**Java 17 or above is required for Minecraft 1.18+**
+You can download it here: https://adoptium.net/
 
 1. Go to the [CurseForge page](https://www.curseforge.com/minecraft/modpacks/enigmatica6) for the modpack version you want to install, and download the server files.
 2. Unzip these into an empty folder.
