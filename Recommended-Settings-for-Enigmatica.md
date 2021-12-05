@@ -27,9 +27,7 @@ Follow the below steps to use recommended settings.
 
 * Use the Allocated Memory slider to assign the [recommended amount of RAM for your PC](#recommended-allocation-amount)
 
-* Paste the below arguments into the `Additional Arguments textbox`
-
-  `-version:1.8+ -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M`
+* [Download Java 17](#downloading-latest-java) is you don't have it already.
 
 * Done!
 
@@ -76,48 +74,10 @@ Assigning more than 8GB is never recommend, as you may actually get worse perfor
 
 ***
 
-
-
 ### Java
-
-CurseForge defaults to using an old version that comes with Minecraft, so you have to set the version yourself.
-
-
 
 ##### Downloading latest Java
 
-The version you should use is the latest Java 8 64-bit, which you can find here:
+The Java version to use is Java 17, which you can find through the link below, the one you need is `Temurin 17 (LTS)`:
 
-https://java.com/en/download/manual.jsp
-
-The one you need is `Windows Offline (64-bit)`
-
-
-
-##### Set CurseForge to use most recent Java 8
-
-* Open the CurseForge App
-* Click the cog icon in the lower left corner
-* Go to the Minecraft tab
-* Scroll down to the `Java Settings` section.
-* In the Additional Arguments textbox, input `-version:1.8+`
-* Done!
-
-***
-
-
-
-### Java Arguments
-
-For optimal performance, we recommend that you use these [Java arguments](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/):
-
-`-version:1.8+ -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M`
-
-In order to set Java arguments using CurseForge, follow these steps:
-
-* Open the CurseForge App
-* Click the cog icon in the lower left corner
-* Go to the Minecraft tab
-* Scroll down to the `Java Settings` section.
-* Put the arguments in the "Additional Arguments textbox"
-* Done!
+https://adoptium.net/
