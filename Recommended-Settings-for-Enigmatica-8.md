@@ -1,6 +1,6 @@
-# Setting up Enigmatica modpacks
+# Setting up Enigmatica 8
 
-Below are the best practices for setting up an Enigmatica modpack instance.
+Below are the best practices for setting up an Enigmatica 8 instance.
 
 * [TL;DR](#TLDR)
 * [Java](#Java)
