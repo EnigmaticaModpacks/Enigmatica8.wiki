@@ -3,13 +3,11 @@
 Below are the best practices for setting up an Enigmatica modpack instance.
 
 * [TL;DR](#TLDR)
+* [Java](#Java)
+  * [Downloading latest Java](#Downloading-latest-Java)
 * [RAM](#RAM)
   * [Setting RAM allocation with CurseForge](#setting-ram-allocation-with-the-curseforge-app)
   * [Recommended amount](#Recommended-allocation-amount)
-* [Java](#Java)
-  * [Downloading latest Java](#Downloading-latest-Java)
-  * [Forcing CurseForge to use most recent Java 8](#set-CurseForge-to-use-most-recent-java-8)
-* [Recommended Java Arguments](#Java-Arguments)
 
 ***
 
@@ -27,16 +25,26 @@ Follow the below steps to use recommended settings.
 
 * Use the Allocated Memory slider to assign the [recommended amount of RAM for your PC](#recommended-allocation-amount)
 
-* [Download Java 17](#downloading-latest-java) is you don't have it already.
+* [Download Java 17](#downloading-latest-java) if you don't have it already.
 
 * Done!
 
+
 ***
+
+### Java
+
+##### Downloading latest Java
+
+The Java version to use is Java 17, which you can find through the link below, the one you need is `Temurin 17 (LTS)`:
+
+https://adoptium.net/
+***
+
 
 ### RAM
 
 All Minecraft modpacks require you to allocate a certain amount of RAM for them to work properly. The amount depends on the modpack.
-
 
 
 ##### Setting RAM allocation with the CurseForge App
@@ -71,13 +79,3 @@ Assigning more than 8GB is never recommend, as you may actually get worse perfor
 | Enigmatica 5                  |        6        |
 | Enigmatica 6                  |        5        |
 | Enigmatica 8                  |        4        |
-
-***
-
-### Java
-
-##### Downloading latest Java
-
-The Java version to use is Java 17, which you can find through the link below, the one you need is `Temurin 17 (LTS)`:
-
-https://adoptium.net/
