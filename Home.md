@@ -1,3 +1,3 @@
-### Welcome to the Enigmatica 8 wiki!
+# Our Wiki Has a New Home!
 
-This Wiki is used to document some of changes we've made throughout the pack, such as config changes, datapack additions, you name it.
+We have a new home for our wiki! Head on over and check it out: https://wiki.enigmatica.net
