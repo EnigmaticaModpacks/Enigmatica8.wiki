@@ -1,0 +1,1 @@
+![Enigmatica 8 Logo](https://i.imgur.com/UJ6ib2t.png)
